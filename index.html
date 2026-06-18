@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>kr2</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="bmi-wrap">
+  <h2 class="bmi-title">Расчёт индекса массы тела</h2>
+
+  <div class="bmi-label">Рост (см)</div>
+  <input class="bmi-input" type="number" id="height" placeholder="введите ваш рост" oninput="calc()">
+  <div class="bmi-hint" id="h-hint"></div>
+
+  <div class="bmi-label">Вес (кг)</div>
+  <input class="bmi-input" type="number" id="weight" placeholder="введите ваш вес" oninput="calc()">
+  <div class="bmi-hint" id="w-hint"></div>
+
+  <hr class="bmi-divider">
+
+  <div class="bmi-label">Ваш результат</div>
+  <div class="bmi-result-box">
+    <div class="bmi-value" id="bmi-val" style="color: #839958;">—</div>
+    <div class="bmi-category" id="bmi-cat" style="color: #839958;"></div>
+  </div>
+</div>
+    
+<script src="./app.js"></script>
+</body>
+</html>
